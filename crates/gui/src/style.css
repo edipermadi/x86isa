@@ -1,0 +1,9 @@
+.mono { font-family: monospace; }
+.row { padding: 1px 6px; }
+.row.current { background: alpha(@theme_selected_bg_color, 0.35); }
+.gutter { color: #e01b24; min-width: 1.4em; }
+.symbol { font-weight: bold; }
+.changed { color: #e66100; font-weight: bold; }
+.registers entry { min-height: 24px; padding: 0 6px; }
+.flags button { min-width: 20px; min-height: 24px; padding: 0 6px; }
+.status { padding: 4px 8px; }

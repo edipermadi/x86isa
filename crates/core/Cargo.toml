@@ -1,0 +1,10 @@
+[package]
+name = "x86isa-core"
+description = "x86-64 instruction set simulator core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "x86isa-run"
+path = "src/bin/x86isa-run.rs"
